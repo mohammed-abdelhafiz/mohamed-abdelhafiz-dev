@@ -21,16 +21,13 @@ I enjoy building full-stack applications using modern technologies, solving real
 ## Tech Stack
 
 ### Frontend
-
 React.js · Next.js · TypeScript · JavaScript (ES6+) · Tailwind CSS · Redux Toolkit · TanStack Query · shadcn/ui · Motion (prev. Framer Motion)
 
 ### Backend
-
-Node.js · Express.js · MongoDB · PostgreSQL · Prisma ORM · REST APIs · JWT Authentication · Redis
+Node.js · Express.js · NestJS · MongoDB · PostgreSQL · Prisma ORM · TypeORM · REST APIs · JWT Authentication · Redis
 
 ### Tools & Services
-
-Git · GitHub · Docker · Clerk · Stripe · UploadThing · Mux · Swagger · Jest · Zod · React Hook Form
+Git · GitHub · Docker · Clerk · Stripe · Stream (Video & Chat) · UploadThing · Mux · Swagger · Jest · Zod · React Hook Form · Inngest · Fly.io
 
 ---
 
@@ -38,6 +35,7 @@ Git · GitHub · Docker · Clerk · Stripe · UploadThing · Mux · Swagger · J
 
 | Project | Demo | Repository |
 |---------|------|------------|
+| **CodeSync** — Real-time collaborative coding platform with a Monaco-based multi-user code editor, live video calls & chat (Stream), and a NestJS + PostgreSQL backend. | [Live](https://code-sync-ten-eta.vercel.app) | [Frontend](https://github.com/mohammed-abdelhafiz/Code-Sync-frontend) · [Backend](https://github.com/mohammed-abdelhafiz/Code-Sync-backend) |
 | **Course+** — A full-stack Learning Management System (LMS) featuring instructor dashboards, Stripe payments, adaptive video streaming with Mux, analytics, course management, and student progress tracking. | [Live](https://course-plus-lms.vercel.app) | [Code](https://github.com/mohammed-abdelhafiz/Course-Plus-lms) |
 | **CollabSpace** — Frontend of my graduation project, a browser-based 3D virtual collaboration platform built with React and Unity WebGL. | [Live](https://collabspace3d.vercel.app) | [Code](https://github.com/mohammed-abdelhafiz/CollabSpace) |
 | **MoCommerce** — Full-stack e-commerce platform with admin dashboard, Stripe payments, analytics, and product management. | [Live](https://mo-commerce-app.vercel.app) | [Code](https://github.com/mohammed-abdelhafiz/MoCommerce-app) |
@@ -60,5 +58,4 @@ Git · GitHub · Docker · Clerk · Stripe · UploadThing · Mux · Swagger · J
 ---
 
 📍 Egypt · Available for Remote & Cairo-based Opportunities
-
 📫 **Email:** <mohamed.abdelhafiz.dev@gmail.com>
